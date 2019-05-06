@@ -1,1 +1,5 @@
-Welcome to the design-react-kit wiki!
+## Welcome to the Design React Kit wiki!
+
+* [Language guidelines](Language-guidelines)
+* [Development guidelines](Development-guidelines)
+* Deployment guidelines (to do)
