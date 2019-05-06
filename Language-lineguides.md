@@ -1,0 +1,3 @@
+Design React Kit is a set of components to help Italian public administration building React web apps. In order to make their work and adoption easier, documentation will be written in Italian.
+
+For the time being though, as we're working together with international contributors, some components will be developed indifferently in Italian and English with plans to translate their documentation at a later stage.
