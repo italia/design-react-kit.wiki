@@ -2,7 +2,7 @@ Release check-list:
 * Bump the correct version in `package.json` => `X.Y.Z` format
 * Wait until the CI goese green (otherwise fix it!)
 * Draft a new release on github
-  * Note that version should be `v.X.Y.Z`
+  * Note that version should be `X.Y.Z` (note: no `v.` as the automatic task won't pick up it otherwise!)
   * Fill both title and content
   * Add this footer at the end:
     ```
