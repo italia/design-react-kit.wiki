@@ -2,4 +2,4 @@
 
 * [Language guidelines](Language-guidelines)
 * [Development guidelines](Development-guidelines)
-* Deployment guidelines (to do)
+* [How to release](How-to-release)
